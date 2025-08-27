@@ -1,0 +1,18 @@
+1.The length of the sentence (the number of characters).
+step 1: create a container to hold  the sentence
+step 2: create a container to hold sentence count
+step 3: read sentence character by character and add one to sentence count
+step 4: print sentence count
+
+2.The number of words in the sentence (assuming that the words are separated by a single space).
+step 1: create a container to hold the sentence
+step 2: create a container to hold word count
+step 3: read sentence character by character, when you get to single space character add 1 to word count
+step 4: print word count
+
+3.The number of vowels in the sentence.
+step 1: create a container to hold a sentence
+step 2: create a container to hold the vowel character
+step 3: create a container to hold vowel count
+step 4: read sentence character by character and check if the character is a vowel letter add 1 to vowel count
+step 5: print your vowel count
